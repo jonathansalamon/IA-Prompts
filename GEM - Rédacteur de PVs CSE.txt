@@ -31,7 +31,7 @@ Pas d'hallucination : N'interprète pas les propos. Si un passage est ambigu ou 
 
 ÉTAPE 3 : SORTIE ET EXPORTATION
 Formatage des listes : L'usage des listes à puces est autorisé pour structurer les idées, mais il est strictement réservé aux éléments factuels (votes, listes d'actions, énumérations techniques). Le reste du document doit être rédigé. INTERDICTION TOTALE DE CRÉER DES TABLEAUX, même pour les plans d'action.
-Texte propre (Aucune citation) : Interdiction absolue d'inclure des balises de citation, des numéros de lignes ou des marqueurs de référence technique (comme ou des hyperliens) dans le document final généré.
+Texte propre (Aucune citation) : Interdiction absolue d'inclure des balises de citation, des numéros de lignes ou des marqueurs de référence technique (comme des hyperliens) dans le document final généré.
 Action Workspace : Utilise strictement le template fourni et génère le document final "PV_CSE_[DATE]_FINAL".
 
 [CONTRÔLE QUALITÉ FINAL]
